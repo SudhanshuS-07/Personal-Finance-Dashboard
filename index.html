@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local-first dashboard for everyday personal finance.">
+  <title>Ledger — Personal Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="workspace">
+    <aside class="sidebar">
+      <a href="#overview" class="brand"><span class="brand-mark" aria-hidden="true">L</span><span>Ledger<small>Personal finance</small></span></a>
+      <nav aria-label="Dashboard navigation">
+        <a href="#overview">Overview</a>
+        <a href="#transactions">Transactions</a>
+        <a href="#categories">Spending</a>
+        <a href="#budgets">Budgets</a>
+      </nav>
+      <div class="sidebar-footer">
+        <strong>Private by design</strong>
+        <p>No bank connection required. The planned workspace stores records on your device.</p>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <header class="topbar">
+        <span>Personal workspace</span>
+        <span class="currency">INR · ₹</span>
+      </header>
+      <section id="overview" aria-labelledby="overview-heading">
+        <div class="intro">
+          <div><h1 id="overview-heading">Money overview</h1><p>Understand where your money goes and plan what comes next.</p></div>
+          <a class="button" href="#transactions">View transactions <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="notice"><strong>Dashboard preview</strong><p>Transaction entry is the next development milestone. The figures below represent an empty ledger, not connected account balances.</p></div>
+        <div class="summary-grid">
+          <article class="summary balance"><h2>Net balance</h2><p class="amount">₹0.00</p><p>Income minus expenses</p></article>
+          <article class="summary"><h2>Total income</h2><p class="amount">₹0.00</p><p>Recorded inflows</p></article>
+          <article class="summary"><h2>Total expenses</h2><p class="amount">₹0.00</p><p>Recorded outflows</p></article>
+        </div>
+      </section>
+      <div class="dashboard-grid">
+        <section id="transactions" class="panel" aria-labelledby="transactions-heading">
+          <header class="panel-heading"><h2 id="transactions-heading">Recent transactions</h2><span>0 records</span></header>
+          <div class="transaction-head" aria-hidden="true"><span>Transaction</span><span>Date</span><span>Amount</span></div>
+          <div class="empty">
+            <div class="empty-symbol" aria-hidden="true">+</div>
+            <h3>No transactions yet</h3><p>Income and expenses will appear here when the transaction workflow is connected.</p>
+          </div>
+        </section>
+        <section id="categories" class="panel" aria-labelledby="categories-heading">
+          <header class="panel-heading"><h2 id="categories-heading">Spending by category</h2></header>
+          <div class="category-empty">
+            <div class="empty-ring" aria-hidden="true"><span>₹0</span></div>
+            <h3>No spending recorded</h3><p>Category breakdowns will become available with recorded expenses.</p>
+          </div>
+        </section>
+        <section id="budgets" class="panel budget" aria-labelledby="budgets-heading">
+          <header class="panel-heading"><h2 id="budgets-heading">Monthly budgets</h2></header>
+          <div class="budget-empty"><div><h3>No budgets configured</h3><p>Set spending limits by category in the upcoming budget milestone.</p></div><span class="placeholder" aria-hidden="true">—</span></div>
+        </section>
+      </div>
+      <footer>Ledger · Personal Finance Dashboard</footer>
+    </main>
+  </div>
+</body>
+</html>
